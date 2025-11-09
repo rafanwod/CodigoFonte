@@ -1,0 +1,379 @@
+﻿  stdafx.cpp
+C:\pteu\shared\character.h(1218,29): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\shared\character.h(1225,40): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\game\game\stdafx.h(112,51): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+C:\pteu\game\game\stdafx.h(114,47): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+C:\pteu\game\game\stdafx.cpp(19,49): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+C:\pteu\game\game\stdafx.cpp(39,47): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+  CApplication.cpp
+  CLua.cpp
+  CMutex.cpp
+  CProcess.cpp
+  CReader.cpp
+  CReaderFile.cpp
+  CSystem.cpp
+  CTimer.cpp
+  CWindow.cpp
+  CWorld.cpp
+  Coin.cpp
+  CoinShop.cpp
+  CoinShopItem.cpp
+  CoinShopTab.cpp
+  EXEMatrix.cpp
+  Event.cpp
+  EventHandler.cpp
+  Node.cpp
+  Timer.cpp
+  X3DEasings.cpp
+  character.cpp
+  chat.cpp
+  common.cpp
+  debug.cpp
+C:\pteu\shared\common.cpp(81,14): warning C4244: 'inicializando': conversão de 'double' para 'float', possível perda de dados
+  def.cpp
+  dice.cpp
+  item.cpp
+  map.cpp
+  party.cpp
+  point.cpp
+  quest.cpp
+  skill.cpp
+  sky.cpp
+  socket.cpp
+  sound.cpp
+C:\pteu\shared\socket.cpp(441,21): warning C4307: '*': estouro de constante integral assinada
+C:\pteu\shared\socket.cpp(547,21): warning C4307: '*': estouro de constante integral assinada
+  strings.cpp
+  unit.cpp
+  AbyssQuestWindow.cpp
+  AccountHandler.cpp
+  AnimationHandler.cpp
+  AntiCheat.cpp
+  BellatraGame.cpp
+  BellatraReward.cpp
+  BlessCastleHandler.cpp
+  CAgingWindow.cpp
+  CAntiDebuggerHandler.cpp
+  CArcherSkillHandler.cpp
+  CAssassinSkillHandler.cpp
+  CAtalantaSkillHandler.cpp
+  CCharacterScreen.cpp
+  CChasingHuntHandler.cpp
+  CChatBox.cpp
+  CCreedHandler.cpp
+  CDailyQuestWindow.cpp
+  CDamageInfo.cpp
+  CFierceWindHandler.cpp
+  CFighterSkillHandler.cpp
+  CGame.cpp
+  CGameAudio.cpp
+  CGameEngine.cpp
+C:\pteu\game\game\CGameEngine.cpp(45,23): warning C4018: '>': incompatibilidade de signed/unsigned
+  CGameGraphic.cpp
+  CGameScreen.cpp
+  CGameTimer.cpp
+  CGameWindow.cpp
+  CGameWorld.cpp
+  CHalloweenHandler.cpp
+  CHolyConvictionHandler.cpp
+  CIceElementalHandler.cpp
+  CImpulsionHandler.cpp
+  CInventory.cpp
+  CKnightSkillHandler.cpp
+  CLethalSightHandler.cpp
+  CLoginHandler.cpp
+  CLoginScreen.cpp
+  CLuaParticleOld.cpp
+  CMagicianSkillHandler.cpp
+  CMechanicanSkillHandler.cpp
+  CMiniMapHandler.cpp
+  CMiraculousLight.cpp
+  CParticle.cpp
+  CParticleDebug.cpp
+  CParticleEmitter.cpp
+  CParticleEngine.cpp
+  CParticleEvent.cpp
+  CParticleFactory.cpp
+  CParticleModifier.cpp
+  CParticleModifierGroup.cpp
+  CParticleObject.cpp
+  CParticleScript.cpp
+  CParticleSystem.cpp
+  CPartyHandler.cpp
+  CPartyWindow.cpp
+  CPikemanSkillHandler.cpp
+  CPriestessSkillHandler.cpp
+  CQuestGame.cpp
+C:\pteu\game\game\CQuestGame.cpp(509,23): warning C4018: '>': incompatibilidade de signed/unsigned
+  CQuestMapHandler.cpp
+  CRedRayHandler.cpp
+  CRingsOfSpearsHandler.cpp
+  CRuptureHandler.cpp
+  CSesmicImpactHandler.cpp
+  CSettingsWindow.cpp
+  CShadowBlinkHandler.cpp
+  CShamanSkillHandler.cpp
+  CSkillEffectHandler.cpp
+  CSound.cpp
+  CStableWindow.cpp
+  CStoneSkinHandler.cpp
+  CSummonTigerHandler.cpp
+  CUserInterface.cpp
+  CVirtualLifeHandler.cpp
+  CVirtualRegenHandler.cpp
+  CWMIReader.cpp
+  CWarehouse.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2541,23): warning C4244: 'argumento': conversão de 'wchar_t' para 'const _Elem', possível perda de dados
+          with
+          [
+              _Elem=char
+          ] (compilando arquivo de origem CWMIReader.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2552): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(_Iter,const _Iter,std::input_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem CWMIReader.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2552): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(_Iter,const _Iter,std::input_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem CWMIReader.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2532): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(const _Iter,const _Iter,std::forward_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem CWMIReader.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2532): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(const _Iter,const _Iter,std::forward_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem CWMIReader.cpp)
+C:\pteu\game\game\CWMIReader.cpp(273): message : consulte a referência à instanciação 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' do modelo que está sendo compilada
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+C:\pteu\game\game\CWMIReader.cpp(273): message : consulte a referência à instanciação 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' do modelo que está sendo compilada
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+  CWarehouseWindow.cpp
+  CWizardTrance.cpp
+  CWorldScreen.cpp
+  Camera.cpp
+  CharacterGame.cpp
+  ChatGame.cpp
+  ChristmasHandler.cpp
+  CoinHandler.cpp
+  CoinShopWindow.cpp
+  CompareItemHandler.cpp
+  Controller.cpp
+  CrystalTowerHandler.cpp
+  DXCamera.cpp
+  DXDepthStencilBuffer.cpp
+  DXEffect.cpp
+  DXEffectFactory.cpp
+  DXFont.cpp
+  DXGeometryInstance.cpp
+  DXGlow.cpp
+  DXGraphicEngine.cpp
+  DXGraphicsDevice.cpp
+  DXImageSceneRenderer.cpp
+  DXIndexBuffer.cpp
+  DXLogger.cpp
+  DXPostProcess.cpp
+  DXRenderTarget.cpp
+  DXRenderer.cpp
+  DXSelectGlow.cpp
+  DXSprite.cpp
+  DXSpriteFactory.cpp
+  DXTexture.cpp
+  DXTextureEngine.cpp
+  DXTextureFactory.cpp
+  DXVertexBuffer.cpp
+  DXVertexDeclaration.cpp
+  DXVertexElements.cpp
+  DXVideoRenderer.cpp
+  DXViewport.cpp
+  DailyQuest.cpp
+  DamageHandler.cpp
+  DiscordAPI.cpp
+  EXE.cpp
+  EXEFace.cpp
+  EXEFrame.cpp
+  EXEMesh.cpp
+  EXEModel.cpp
+  EXEPoint.cpp
+  EXERender.cpp
+  EXETexture.cpp
+  EXEUglyRefactor.cpp
+  EXEVertex.cpp
+  EXEVertexCache.cpp
+  EasterEventHandler.cpp
+  EffectGame.cpp
+  EventGirlHandler.cpp
+  ExportFile.cpp
+  ExportINXFile.cpp
+  ExportSMDFile.cpp
+  ForceOrbHandler.cpp
+  Game.cpp
+  GameCore.cpp
+  GameDump.cpp
+  GameProtect.cpp
+  GrandFury.cpp
+  GrandFuryWindow.cpp
+  GuideGame.cpp
+  HUDController.cpp
+  HalloweenModel.cpp
+  ImportFile.cpp
+  ImportINXFile.cpp
+  ImportSMDFile.cpp
+  InputBox.cpp
+  ItemCreator.cpp
+  ItemHandler.cpp
+  ItemTimerHandler.cpp
+  ItemWindowHandler.cpp
+  Keyboard.cpp
+  LaunchGame.cpp
+  Logger.cpp
+  LoginModel.cpp
+  MDamageInfo.cpp
+  Main.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2541,23): warning C4244: 'argumento': conversão de 'wchar_t' para 'const _Elem', possível perda de dados
+          with
+          [
+              _Elem=char
+          ] (compilando arquivo de origem Main.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2552): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(_Iter,const _Iter,std::input_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem Main.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2552): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(_Iter,const _Iter,std::input_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem Main.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2532): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(const _Iter,const _Iter,std::forward_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem Main.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\xstring(2532): message : consulte a referência à instanciação 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<wchar_t*>(const _Iter,const _Iter,std::forward_iterator_tag)' do modelo que está sendo compilada
+          with
+          [
+              _Iter=wchar_t *
+          ] (compilando arquivo de origem Main.cpp)
+C:\pteu\game\game\Main.cpp(335): message : consulte a referência à instanciação 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' do modelo que está sendo compilada
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+C:\pteu\game\game\Main.cpp(335): message : consulte a referência à instanciação 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' do modelo que está sendo compilada
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+  ManageWindow.cpp
+  ManufactureHandler.cpp
+  MapGame.cpp
+  MessageBox.cpp
+  MixGuildHandler.cpp
+  MixGuildWindow.cpp
+  MixHandler.cpp
+  Model.cpp
+  Mouse.cpp
+  NeverSinkHandler.cpp
+  ObjectOwner.cpp
+  Particle.cpp
+  PerfectItemViewHandler.cpp
+  QuestBookHandler.cpp
+  QuestGame.cpp
+  QuestWindow.cpp
+  RankListHandler.cpp
+  RankListWindow.cpp
+  RecvPacket.cpp
+  RessurectionHandler.cpp
+  Screen.cpp
+  SettingsHandler.cpp
+  SettingsModel.cpp
+  SettingsView.cpp
+  ShamanHandler.cpp
+  SkillDataHandler.cpp
+  SkillManager.cpp
+  SkillTimerInfo.cpp
+  SocketGame.cpp
+  StableHandler.cpp
+C:\pteu\game\game\SkillManager.cpp(4357,20): warning C4244: '*=': conversão de 'double' para 'int', possível perda de dados
+  TestEditor.cpp
+  TestMapHandler.cpp
+  TestScreen.cpp
+  TextWindow.cpp
+  TimerSkill.cpp
+  TitleBox.cpp
+  ToolTip.cpp
+  TradeHandler.cpp
+  UIAnimation.cpp
+  UIBitmapFont.cpp
+  UIButton.cpp
+  UIChargeBar.cpp
+  UICheckBox.cpp
+  UIComboBox.cpp
+  UIControllerGeneral.cpp
+  UICounter.cpp
+  UIDropdownMenu.cpp
+  UIElement.cpp
+  UIEvent.cpp
+  UIGroup.cpp
+  UIImage.cpp
+  UIImageBox.cpp
+  UIImageLoader.cpp
+  UIImageRender.cpp
+  UIInputField.cpp
+  UIItemBox.cpp
+  UIItemInfoBox.cpp
+  UIList.cpp
+  UIMessageBallon.cpp
+  UIScroll.cpp
+  UISkillInfoBox.cpp
+  UIText.cpp
+  UITextWindow.cpp
+  UITooltip.cpp
+  UIUnitMesh.cpp
+  UIWindow.cpp
+  UnitGame.cpp
+  View.cpp
+  WinDump.cpp
+  WindowTest.cpp
+  gamebellatra.cpp
+  gamecharacterstatus.cpp
+C:\pteu\game\game\gamecharacterstatus.cpp(92,186): warning C4244: '=': conversão de 'float' para 'int', possível perda de dados
+  gameeffectfollow.cpp
+  gameinterface.cpp
+  gameinventory.cpp
+  gamemessagebox.cpp
+  gameskill.cpp
+  md5.cpp
+  DLL.cpp
+C:\pteu\shared\character.h(1218,29): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\shared\character.h(1225,40): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\game\game\stdafx.h(112,51): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+C:\pteu\game\game\stdafx.h(114,47): warning C5040: especificações de exceção dinâmicas são válidas somente no C++14 e em versões anteriores; tratar como noexcept(false)
+LINK : warning LNK4075: ignorando '/INCREMENTAL' devido a especificação '/OPT:ICF'
+  CApplication.obj : MSIL .netmodule ou módulo compilado com /GL encontrado; reiniciando link com /LTCG; adicione /LTCG ao link da linha de comando para melhorar performance do vinculador
+LINK : warning LNK4075: ignorando '/INCREMENTAL' devido a especificação '/LTCG'
+     Criando biblioteca C:\pteu\game\Release\game.lib e objeto C:\pteu\game\Release\game.exp
+  Gerando código
+  Finalizada a geração de código
+  game.vcxproj -> C:\pteu\game\Release\game.dll
+  C:\pteu\game\Release\game.dll
+  1 arquivo(s) copiado(s)

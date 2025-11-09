@@ -1,0 +1,171 @@
+﻿  stdafx.cpp
+C:\pteu\Shared\character.h(1218,29): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\Shared\character.h(1225,40): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+  CApplication.cpp
+  CConfig.cpp
+  CConfigFile.cpp
+  CConfigFileReader.cpp
+  CConfigFileWriter.cpp
+  CCore.cpp
+  CMutex.cpp
+  CProcess.cpp
+  CReader.cpp
+  CReaderFile.cpp
+  CSystem.cpp
+C:\pteu\shared\CSystem.cpp(7,2): warning C4996: 'GetVersionExA': foi declarado preterido
+C:\pteu\shared\CSystem.cpp(10,2): warning C4996: 'GetVersionExA': foi declarado preterido
+  CWindow.cpp
+  CWorld.cpp
+  Coin.cpp
+  CoinShop.cpp
+  CoinShopItem.cpp
+  CoinShopTab.cpp
+  character.cpp
+  common.cpp
+C:\pteu\shared\common.cpp(81,14): warning C4244: 'inicializando': conversão de 'double' para 'float', possível perda de dados
+  debug.cpp
+  Compilando...
+  def.cpp
+  dice.cpp
+  item.cpp
+  map.cpp
+  party.cpp
+  point.cpp
+  quest.cpp
+  socket.cpp
+C:\pteu\shared\socket.cpp(441,21): warning C4307: '*': estouro de constante integral assinada
+C:\pteu\shared\socket.cpp(547,21): warning C4307: '*': estouro de constante integral assinada
+  sound.cpp
+  strings.cpp
+  unit.cpp
+  user.cpp
+  AgeHandler.cpp
+  Archer.cpp
+  Assassin.cpp
+  Atalanta.cpp
+  BlessCastleHandler.cpp
+  BotServerHandler.cpp
+  BotShopServerHandler.cpp
+  CBotServerAIHandler.cpp
+  Compilando...
+  CManufactureHandler.cpp
+  CPartyHandler.cpp
+  CPetSystemHandler.cpp
+C:\pteu\Server\server\CPetSystemHandler.cpp(212,26): warning C4553: '==': o resultado da expressão não usado; você pretendia que fosse '='?
+  CRollDiceHandler.cpp
+  CServer.cpp
+  CServerConfig.cpp
+  CServerHandler.cpp
+  CServerManager.cpp
+  CServerWindow.cpp
+  CServerWorld.cpp
+  CWarehouseHandler.cpp
+  ChristmasHandler.cpp
+  CoinShopHandler.cpp
+  DamageHandler.cpp
+  EasterHandler.cpp
+  EventGirlHandler.cpp
+  Fighter.cpp
+  FuryArenaHandler.cpp
+  HNSSkill.cpp
+  HalloweenHandler.cpp
+  Compilando...
+  Knight.cpp
+  Logger.cpp
+  Magician.cpp
+  Main.cpp
+  Mechanician.cpp
+  MixHandler.cpp
+  Pikeman.cpp
+C:\pteu\Server\server\Pikeman.cpp(416,13): warning C4101: 'chain': variável local não referenciada
+  Priestess.cpp
+  QuestArenaHandler.cpp
+  RankingListHandler.cpp
+  SQLConnection.cpp
+  SQLSkill.cpp
+  Shaman.cpp
+  SocketSystemHandler.cpp
+  TestMapHandler.cpp
+  TradeHandler.cpp
+C:\pteu\Server\server\TradeHandler.cpp(304,116): warning C4244: 'argumento': conversão de 'double' para 'int', possível perda de dados
+C:\pteu\Server\server\TradeHandler.cpp(307,87): warning C4244: 'argumento': conversão de 'double' para 'int', possível perda de dados
+C:\pteu\Server\server\TradeHandler.cpp(315,139): warning C4244: 'argumento': conversão de 'double' para '__int64', possível perda de dados
+C:\pteu\Server\server\TradeHandler.cpp(320,130): warning C4244: 'argumento': conversão de 'double' para '__int64', possível perda de dados
+  Utilities.cpp
+  WinDump.cpp
+  accountserver.cpp
+  bellatraserver.cpp
+  Compilando...
+  blesscastleserver.cpp
+  characterserver.cpp
+  chatserver.cpp
+  cheatserver.cpp
+  eventserver.cpp
+  globals.cpp
+  itemserver.cpp
+C:\pteu\Server\server\itemserver.cpp(4357,3): warning C4353: extensão não padrão usada: constante 0 como expressão de função. Use função intrínseca '__noop'
+  logserver.cpp
+  lootserver.cpp
+  mapserver.cpp
+  netserver.cpp
+  packetserver.cpp
+  pvpserver.cpp
+  questserver.cpp
+  server.cpp
+  servercommand.cpp
+  servercore.cpp
+  socketserver.cpp
+  unitdataserver.cpp
+  unitinfo.cpp
+  Compilando...
+  unitserver.cpp
+  userdataserver.cpp
+  userserver.cpp
+  DLL.cpp
+C:\pteu\Shared\character.h(1218,29): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+C:\pteu\Shared\character.h(1225,40): warning C4838: a conversão de 'unsigned int' em 'int' requer uma conversão de restrição
+     Criando biblioteca C:\pteu\Server\data\server.lib e objeto C:\pteu\Server\data\server.exp
+  Gerando código
+  931 of 8486 functions (11.0%) were compiled, the rest were copied from previous compilation.
+    2 functions were new in current compilation
+    325 functions had inline decision re-evaluated but remain unchanged
+  Finalizada a geração de código
+  server.vcxproj -> C:\pteu\Server\data\server.dll
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\Data\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\Data\Maps\.
+  C:\pteu\Server\data\server.exp
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.iobj
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.pdb
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - loginserver.dist.ini
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.*
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - Server.exe
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.dll
+  1 arquivo(s) copiado(s)
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\Data\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\Maps\.
+  C:\pteu\Server\data\server.exp
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.iobj
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.pdb
+  ViolaþÒo de compartilhamento
+  Arquivo nÒo encontrado  - AutoRestart.bat
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - gameserver.dist.ini
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.*
+  Arquivo nÒo encontrado  - Server.exe
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.dll
+  ViolaþÒo de compartilhamento

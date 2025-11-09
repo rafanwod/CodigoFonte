@@ -1,0 +1,46 @@
+﻿  characterserver.cpp
+     Criando biblioteca C:\pteu\Server\data\server.lib e objeto C:\pteu\Server\data\server.exp
+  Gerando código
+  1 of 8486 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+  Finalizada a geração de código
+    0 functions were new in current compilation
+    98 functions had inline decision re-evaluated but remain unchanged
+  server.vcxproj -> C:\pteu\Server\data\server.dll
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\Data\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\game-server\Maps\.
+  C:\pteu\Server\data\server.exp
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.iobj
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.pdb
+  1 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - AutoRestart.bat
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - gameserver.dist.ini
+  Arquivo nÒo encontrado  - *.*
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - Server.exe
+  C:\pteu\Server\data\server.dll
+  1 arquivo(s) copiado(s)
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\Data\.
+  Já existe uma subpasta ou um arquivo C:\pteu\Server\login-server\Data\Maps\.
+  C:\pteu\Server\data\server.exp
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.iobj
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  C:\pteu\Server\data\server.pdb
+  1 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - loginserver.dist.ini
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - *.*
+  0 arquivo(s) copiado(s)
+  0 arquivo(s) copiado(s)
+  Arquivo nÒo encontrado  - Server.exe
+  C:\pteu\Server\data\server.dll
+  ViolaþÒo de compartilhamento
